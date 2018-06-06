@@ -10,7 +10,7 @@ Please detail the data files below (including an example or two) and the chappie
 
 The chappie produces two data files after execution: chappie.trace.csv and chappie.thread.csv. The files are an archive of the program state at each chappie timestamp.
 
-## Timestamp
+### Timestamp
 
 A chappie timestamp is the amount of time chappie believes it has run since program start. The timestamp is the polling rate times the number of measurements but does not take into account the measurement overhead. The overhead has been observed to be small for native Java measurements (Thread.State, MXBean) and large for JNA measurements (jRAPL, Thread Core).
 
