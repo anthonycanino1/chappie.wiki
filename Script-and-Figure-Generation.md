@@ -8,6 +8,36 @@ Please detail the data files below (including an example or two) and the chappie
 
 ## Chappie data files
 
+The chappie produces two data files after execution: chappie.trace.csv and chappie.thread.csv. The files are an archive of the program state at each chappie timestamp.
+
+## Timestamp
+
+A chappie timestamp is the amount of time chappie believes it has run since program start. The timestamp is the polling rate times the number of measurements but does not take into account the measurement overhead. The overhead has been observed to be small for native Java measurements (Thread.State, MXBean) and large for JNA measurements (jRAPL, Thread Core).
+
+### Trace
+
+chappie.trace.csv is a long format data frame of the number of threads per state for each chappie timestamp; e.g.
+
+|time|count|state   |
+|----|-----|--------|
+| 0  |  4  |active  |
+| 0  |  3  |inactive|
+
+### Thread
+
+chappie.thread.csv is a long format data frame describing the chappie thread state for each thread and timestamp. The chappie thread state is made up of the following information:
+
+- The core that the thread is executing on
+- The differential package energy consumption (CPU + cache) in joules
+- The differential DRAM energy consumption in joule
+- The differential memory allocation in bytes
+
+The data frame layout is
+
+|time|thread|core|cpu|dram|bytes|
+|-|-|-|-|-|-|
+|0|Chaperone|11|0.012|0.0009|1300000
+
 ## Chappie plots
 
 ## Generating plots from data files
