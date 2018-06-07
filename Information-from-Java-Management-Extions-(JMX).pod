@@ -1,0 +1,28 @@
+<h1>Java Management Extensions (JMX)</h1>
+
+Examples of information offered:
+
+<ul>
+<li>Number of invocations to the Garbage Collector</li>
+<li>Time spent in Garbage Collection</li>
+<li>Number of locks obtained by the current thread</li>
+<li>Total time a thread spent in the blocked state</li>
+</ul>
+
+There are different types of Managed Beans. Each bean provides specialized information. To see a list of all types of managed beans, visit: 
+<a herf="https://docs.oracle.com/javase/7/docs/api/java/lang/management/package-summary.html">java.lang.management</a>
+<br/>
+Example: <b>GarbageCollectorMXBean</b> provides information related to garbage collection.
+
+<h1>Identifying Spinning Threads</h1>
+
+One way to identify a spinning thread could by recording :
+<ul>
+    <li>The size of the stack trace of each thread.</li>
+    <li>The name of the last 2 or 3 method names in the stack trace.</li>
+</u>
+
+A primitive spinning thread with while(true) {No Method Invocations in here}, will have the number of elements and method names in its stack trace fixed for most of the duration of program execution.
+
+
+
