@@ -12,6 +12,7 @@ Examples of information offered:
 There are different types of Managed Beans. Each bean provides specialized information. To see a list of all types of managed beans, visit: "java.lang.management summary" at  https://docs.oracle.com/javase/7/docs/api/java/lang/management/package-summary.html.
 
 <br/>
+<br/>
 Example: <b>GarbageCollectorMXBean</b> provides information related to garbage collection.
 
 <h1>Identifying Spinning Threads</h1>
