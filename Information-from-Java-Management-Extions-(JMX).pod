@@ -10,6 +10,7 @@ Examples of information offered:
 </ul>
 
 There are different types of Managed Beans. Each bean provides specialized information. To see a list of all types of managed beans, visit: 
+L<a|https://docs.oracle.com/javase/7/docs/api/java/lang/management/package-summary.html>
 <a herf="https://docs.oracle.com/javase/7/docs/api/java/lang/management/package-summary.html">java.lang.management</a>
 <br/>
 Example: <b>GarbageCollectorMXBean</b> provides information related to garbage collection.
