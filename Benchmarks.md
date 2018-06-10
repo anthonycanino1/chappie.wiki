@@ -1,28 +1,72 @@
-The following is a list of benchmarks that we are using for chappie.
+# chappie
 
-* chappiebench
-* dacapo
-* graphchi
+The current chaperone uses a modified jdk that instantiates the chaperone during start up. For execution on our system at Binghamton University, you will have to add the following to your bash shell before doing anything else:
 
-For each benchmark, please include a few notes about installing and running. We don't have to rewrite the installation instructions for the benchmarks; instead, just jot down a few things that might be helpful if someone familiar with chappie but unfamiliar with the specific benchmark needs to run.
+```bash
+export JAVA_HOME=/home/timur/Research/jdk9/build/linux-x86_64-normal-server-release/jdk
+export PATH=$JAVA_HOME/bin:$PATH
+```
 
 ## chappiebench
 
+### Building
+chappiebench is built by executing
+
+```bash
+$ ant jar
+```
+
+at `/chappiebench/chappiebench`.
+
+### Running
+chappiebench is run by executing
+
+```bash
+$ sudo ./run.sh
+```
+
+at `/chappiebench/chappiebench/run`.
+
 ## dacapo
 
-## pagerank
+### Building
+dacapo requires `dacapo-9.12-bach.jar` at `/chappiebench/dacapo`. It can be obtained from `/home/timur/Projects/chappiebench/dacapo/` or through.
 
-## GraphChi:
+Once the `.jar` has been acquired, dacapo is built by executing
+
+```bash
+$ ant jar
+```
+at `/chappiebench/dacapo`.
+
+### Running
+dacapo is run by executing'
+
+```bash
+$ sudo ./run.sh
+```
+
+at `/chappiebench/dacapo/run`.
+
+## GraphChi
+
 The project is currently present in my home directory path:
-</home/rsaxena3/work/graphchi-java>
+`/home/rsaxena3/work/graphchi-java`
 
-* To compile and create jar with dependencies:
-**> mvn clean compile install assembly:single**
-The above line will create a dependency jar in target/ folder
+### Building
+GraphChi's jar is built with
 
-* To run Pagerank with chappie:
-**> sudo java -Xmx2048m -cp target/graphchi-java-0.2.2-jar-with-dependencies.jar:/home/rsaxena3/work/chappie/chappie.jar edu.cmu.graphchi.apps.PagerankChappie twitter/twitter-2010.txt 1 edgelist**
+```bash
+$ mvn clean compile install assembly:single
+```
 
-* The number '1' (second last parameter) represents number of shards, and is configurable up-to 20 shards
+the resultant jar will be placed in `/graphchi/target/`.
 
-As per new chappie implementation I've commented **Chaperone.chaperone.dismiss()** 
+### Running
+pagerank is run with:
+
+```bash
+$ shards=<number of shards you want to use for graphchi, up to 20>
+$ export CHAPPIE_PATH=/home/your user name/path/to/chappie.jar
+$ sudo java -Xmx2048m -cp target/graphchi-java-0.2.2-jar-with-dependencies.jar:$CHAPPIE_PATH edu.cmu.graphchi.apps.PagerankChappie twitter/twitter-2010.txt shards edgelist
+```
