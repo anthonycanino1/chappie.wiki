@@ -34,7 +34,7 @@ chappie.thread.csv is a long format data frame describing the chappie thread sta
 
 The data frame layout is
 
-|time|thread|core|cpu|dram|bytes|
+|time|thread|core|package|dram|bytes|
 |-|-|-|-|-|-|
 |0|Chaperone|11|0.012|0.0009|1300000
 
