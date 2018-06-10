@@ -29,7 +29,7 @@ chappie.thread.csv is a long format data frame describing the chappie thread sta
 
 - The core that the thread is executing on
 - The differential package energy consumption (CPU + cache) in joules
-- The differential DRAM energy consumption in joule
+- The differential DRAM energy consumption in joules
 - The differential memory allocation in bytes
 
 The data frame layout is
