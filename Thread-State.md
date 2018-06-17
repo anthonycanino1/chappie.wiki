@@ -20,3 +20,11 @@ chappie uses [jRAPL](http://kliu20.github.io/jRAPL) to make instantaneous measur
 
 ### Memory
 chappie uses [ThreadMXBean](https://docs.oracle.com/javase/8/docs/jre/api/management/extension/com/sun/management/ThreadMXBean.html) to track the memory allocation of a thread during runtime. There are some small caveats to setting up com.sun.management.ThreadMXBean, but they are easily handled.
+
+### State Record
+
+The following is an example of a chappie thread state
+
+|time|thread|core|package|dram|bytes|
+|-|-|-|-|-|-|
+|0|Chaperone|11|0.012|0.0009|1300000
