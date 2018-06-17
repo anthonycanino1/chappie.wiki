@@ -1,11 +1,33 @@
-# chappie
+In order to run chappie, your system must have GLIBC to provide access to the core measurements.
 
-The current chaperone uses a modified jdk that instantiates the chaperone during start up. For execution on our system at Binghamton University, you will have to add the following to your bash shell before doing anything else:
+chappie uses a Java Agent to inject a method for core mapping into Runnable.run. The agent is included in chappie.jar, so the path used for chappie is sufficient.
+
+chappie bootstraps the main method of another Java program using the [URLClassLoader](https://docs.oracle.com/javase/8/docs/api/java/net/URLClassLoader.html). This is required so that the invoked program is in the same process as chappie. The invocation is effectively identical to regular java execution.
+
+Consider executing chappie_test, a microbenchmark we use for testing. Normally, it is invoked with
 
 ```bash
-export JAVA_HOME=/home/timur/Research/jdk9/build/linux-x86_64-normal-server-release/jdk
-export PATH=$JAVA_HOME/bin:$PATH
+export $JARS="/home/timur/Projects/chappie/test/chappie_test.jar"
+
+java -cp $JARS chappie_test.Benchmark 1
 ```
+
+to run a single matrix multiplication thread. To bootstrap this with chappie, we need to provide a url link to the jar as well as the same execution parameters
+
+```bash
+export CHAPPIE_PATH="/home/timur/Projects/chappie/chappie.jar"
+export JARS="$CHAPPIE_PATH:/home/timur/Projects/chappie/test/chappie_test.jar"
+
+jar_url=file://home/timur/Projects/chappie/test/chappie_test.jar
+
+java -cp $JARS -javaagent:$CHAPPIE_PATH chappie.Chaperone $jar_url chappie_test.Benchmark 1
+```
+
+This will execute the matrix multiplication program while also observing the runtime.
+
+An example directory is provided along with a template at `chappie/test/run/` to assist in benchmark creation.
+
+# The info below here is deprecated and needs to be updated once we have settled into the new framework
 
 ## chappiebench
 
