@@ -12,4 +12,4 @@ Our current solution uses [javassist](http://jboss-javassist.github.io/javassist
 
 The injected method maps the Thread name to the result of gettid, which is invoked by the calling thread as a result of the modification. As a result, an external library can provide a Thread's name to retrieve its tid. We abstract away most of this work into a single [getCore()](https://github.com/anthonycanino1/chappie/blob/master/src/chappie/util/GLIBC.java#L52) method that requires only the Thread name. getCore() reads in the file, extracts the 38th element and parses it into an int.
 
-As a result, chappie can call getCore(pid, name) during its polling to get the core of a thread. Certain system threads cannot be mapped, so chappie provides a default -1 to indicate this.
+As a result, chappie can call getCore(name) during its polling to get the core of a thread. Certain system threads cannot be mapped, so chappie provides a default -1 to indicate this.
