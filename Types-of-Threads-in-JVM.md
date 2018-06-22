@@ -30,3 +30,8 @@ run() {
 <h4>Signal Dispatcher/Handler</h4>
 Signals such as SIGKILL are handles by the Signal Dispatches / Handler thread.
 
+<h4>Garbage Collection Threads</h4>
+Depending on the JVM implementation, there could be more than one Garbage Collection thread.  Before performing garage collection, all other thread much reach a safe executing point and mush yield.
+
+The timer thread mentioned earlier might do some coordination between various background threads.
+
