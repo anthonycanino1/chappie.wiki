@@ -28,5 +28,5 @@ run() {
 </code>
 
 <h4>Signal Dispatcher/Handler</h4>
-
+Signals such as SIGKILL are handles by the Signal Dispatches / Handler thread.
 
