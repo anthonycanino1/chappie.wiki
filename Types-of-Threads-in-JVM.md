@@ -11,7 +11,7 @@ Reference : <a href="http://blog.jamesdbloom.com/JVMInternals.html#threads">RVM 
 These threads perform jobs periodically. Example of such threads is the TimerThread in JikesRVM. The TimerThread can ask individual threads for example to read performance counter values as soon as they take the next yield point.
 These threads have the following structure
 
-start();
+<code>
 run() {
     while(true) {
    
@@ -25,7 +25,6 @@ run() {
          }
     }
 }
-end();
-
+</code>
 
 
