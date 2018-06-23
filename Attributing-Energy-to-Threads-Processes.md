@@ -8,3 +8,5 @@ Execution times of individual threads is a substantial part of their attribution
 
 <h3><a href="https://www.usenix.org/system/files/conference/atc17/atc17-smejkal.pdf">E-Team: Practical Energy Accounting   for Multi-Core Systems</a></h3>
 
+Attributes energy to whole applications instead of threads. They modify or implement a new Operating Systems Schedule called Team-Scheduler. They schedule threads that belong to the same application/process on the same package/CPU. Any utilized cores get assigned idle threads. This way, the eliminate intervention from other applications.
+
