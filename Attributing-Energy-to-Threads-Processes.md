@@ -14,5 +14,5 @@ In order to use e-team we have to download their modified OS version TUD-OS and 
 
 <a href="https://github.com/TUD-OS/eteam">TUD-OS e-team version</a>
 <br/>
-<a href="https://github.com/TUD-OS/eteam-rt">e-team library</a>.
+<a href="https://github.com/TUD-OS/eteam-rt">e-team Library</a>.
 
