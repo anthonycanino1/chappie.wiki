@@ -10,3 +10,9 @@ Execution times of individual threads is a substantial part of their attribution
 
 Attributes energy to whole applications instead of threads. They modify or implement a new Operating Systems Scheduler called Team-Scheduler. They schedule threads that belong to the same application/process on the same package/CPU. Any utilized cores get assigned idle threads. This way, the eliminate intervention from other applications.
 
+In order to use e-team we have to download their modified OS version TUD-OS and the e-team library. The e-team library depends on their OS modifications.
+
+<a href="https://github.com/TUD-OS/eteam">TUD-OS e-team version</a>
+<br/>
+<a href="https://github.com/TUD-OS/eteam-rt">e-team library</a>.
+
