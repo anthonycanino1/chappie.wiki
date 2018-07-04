@@ -3,6 +3,7 @@ A python script that generates cvs reports from "chappie.thread.data.csv" by exe
 <br/>
 <br/>
 <ul>
-    <li>Loading "chappie.thread.data.csv" file into the database </li>
+    <li>Loading "chappie.thread.data.csv" file into the database. More than one file can be loaded </li>
+    <li>Executing queries on the database and exporting the query result as csv</li>
 </ul>
 
