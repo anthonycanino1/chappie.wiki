@@ -51,4 +51,14 @@ The structure of the sql is as follows
 <li>Do not split the query into multiple lines. The parser parses line by line to distinguish the name from the query</li>
 </ul>
 
+Below is an example sql file content:
+<br/>
+<code>
+byte_energy
+SELECT time,SUM(dram),SUM(pkg),SUM(bytes) FROM chappie_thread_data where benchmark_name = ? GROUP BY benchmark_name,time ORDER BY TIME
+ASC
+byte_energy_per_thread
+SELECT time,thread_name,SUM(dram),SUM(pkg),SUM(bytes) FROM chappie_thread_data where benchmark_name = ? GROUP BY benchmark_name,time, thread_name ORDER BY thread_name,TIME ASC
+</code>
+
 <h3>Still working on the documentation ... Will notify team once done</h3>
