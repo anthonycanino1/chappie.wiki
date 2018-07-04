@@ -16,7 +16,11 @@ There is only one table that has the same structure as the "chappie.thread.data.
 <tr><td>Column Name</td><td>Type</td></tr>
 <tr><td>benchmark_name</td><td>string</td></tr>
 <tr><td>thread_name</td><td>string</td></tr>
-<tr><td>thread_name</td><td>string</td></tr>
+<tr><td>dram</td><td>Decimal</td></tr>
+<tr><td>pkg</td><td>Decimal</td></tr>
+<tr><td>time</td><td>Integer</td></tr>
+<tr><td>bytes</td><td>Integer</td></tr>
+<tr><td>core</td><td>Integer</td></tr>
 </table>
 
 
