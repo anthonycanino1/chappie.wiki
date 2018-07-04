@@ -69,4 +69,4 @@ You can write any queries you want. However, there the following "where clause p
 With sql, generating reports is much simpler with less time. For example, we can merge intervals in SQL by using inner queries and group-by.
 
 <h3>Resetting Database and Removing Everything</h3>
-The script generates a file <b>"chappo.db"</b>. If you want to delete everything inserted and start again, just delete this file.
+The script generates a file <b>"chappo.db"</b>. If you want to delete everything and start again, just delete this file.
