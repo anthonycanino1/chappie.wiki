@@ -29,5 +29,6 @@ The script file name is <b>analyze.py</b> and it requires a file <b>kutils.py</b
 The script has following parameters:
 
 <ul>
-    <li>mode: Are we running to insert data or to query data ? Values: <b>insert</b> or <b>report</b>/li>
+    <li>mode: Are we running to insert data or to query data ? Values: <b>insert</b> or <b>report</b></li>
+    <li>input: The path to the csv file that contains chappie thread data. Example: <b>sunflow_large_thread.csv</b></li>
 </ul>
