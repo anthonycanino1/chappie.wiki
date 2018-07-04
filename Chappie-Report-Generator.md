@@ -1,3 +1,7 @@
 <h3>Chappie Report Generator Tool:</h3>
-A python script that generates cvs reports from the thread_stat data. It accepts a query or set of sql queries and writes the result of each query to a file.
+A python script that generates cvs reports from "chappie.thread.data.csv" by executing direct sql statements. The following functionalities are supported:
+
+<ul>
+    <li>Loading "chappie.thread.data.csv" file into the database </li>
+</ul>
 
