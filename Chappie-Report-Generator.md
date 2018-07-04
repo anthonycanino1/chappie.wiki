@@ -41,4 +41,14 @@ Example:
 
 <h3>Querying and extracting data</h3>
 Example: <code>python analyze.py -mode report -sql_file default.sql -benchmark test1</code>
+
+<h3>Structure of the SQL File</h3>
+The structure of the sql is as follows
+<ul>
+<li>line 1 contains the query name</li>
+<li>the following line contains the query</li>
+<li>you can put as many query as you want as long as you follow the above convention. For example, line 3 query name, line 4 contains the query</li>
+<li>Do not split the query into multiple lines. The parser parses line by line to distinguish the name from the query</li>
+</ul>
+
 <h3>Still working on the documentation ... Will notify team once done</h3>
