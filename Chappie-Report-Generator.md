@@ -7,3 +7,14 @@ A python script that generates cvs reports from "chappie.thread.data.csv" by exe
     <li>Executing queries on the database and exporting the query result as csv</li>
 </ul>
 
+<h3>Database/Tables:</h3>
+
+There is only one table that has the same structure as the "chappie.thread.data.csv" with one addition column that stores the benchmark name. Hence, data for more than one benchmark can be stored.
+
+<table>
+<tr><td colspan="2" align="center">chappie_thread_data</td></tr>
+<tr><td>Column Name</td><td>Type</td></tr>
+<tr><td></td><td></td></tr>
+</table>
+
+
