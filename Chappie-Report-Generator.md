@@ -38,3 +38,7 @@ The script has following parameters:
 <h3>Inserting Data</h3>
 Example:
 <code>python analyze.py -mode insert -input chappie.thread.data.csv -benchmark test1</code>
+
+<h3>Querying and extracting data</h3>
+
+<h3>Still working on the documentation ... Will notify team once done</h3>
