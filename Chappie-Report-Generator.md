@@ -24,3 +24,5 @@ There is only one table that has the same structure as the "chappie.thread.data.
 </table>
 <div>
 
+<h3>Inserting the data into the db :</h3>
+
