@@ -25,4 +25,4 @@ There is only one table that has the same structure as the "chappie.thread.data.
 </div>
 
 <h3>Inserting the data into the db :</h3>
-The script file name is <b color="red">analyze.py</b>
+The script file name is <b>analyze.py</b> and it requires a file <b>kutils.py</b> that is included in the same repository.
