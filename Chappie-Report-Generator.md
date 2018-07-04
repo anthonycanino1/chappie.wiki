@@ -54,10 +54,9 @@ The structure of the sql is as follows
 Below is an example sql file content:
 <br/>
 <code>
-byte_energy
-SELECT time,SUM(dram),SUM(pkg),SUM(bytes) FROM chappie_thread_data where benchmark_name = ? GROUP BY benchmark_name,time ORDER BY TIME
-ASC
-byte_energy_per_thread
+byte_energy<br/>
+SELECT time,SUM(dram),SUM(pkg),SUM(bytes) FROM chappie_thread_data where benchmark_name = ? GROUP BY benchmark_name,time ORDER BY TIME ASC <br/>
+byte_energy_per_thread<br/>
 SELECT time,thread_name,SUM(dram),SUM(pkg),SUM(bytes) FROM chappie_thread_data where benchmark_name = ? GROUP BY benchmark_name,time, thread_name ORDER BY thread_name,TIME ASC
 </code>
 
