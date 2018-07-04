@@ -53,7 +53,7 @@ The structure of the sql is as follows
 
 Below is an example sql file content:
 <br/>
-<div>
+<div style="background-color:grey !important">
 byte_energy<br/>
 SELECT time,SUM(dram),SUM(pkg),SUM(bytes) FROM chappie_thread_data where benchmark_name = ? GROUP BY benchmark_name,time ORDER BY TIME ASC <br/>
 byte_energy_per_thread<br/>
