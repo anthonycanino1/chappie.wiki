@@ -24,5 +24,10 @@ There is only one table that has the same structure as the "chappie.thread.data.
 </table>
 </div>
 
-<h3>Inserting the data into the db :</h3>
+<h3>Script Parameters and Environment</h3>
 The script file name is <b>analyze.py</b> and it requires a file <b>kutils.py</b> that is included in the same repository.
+The script has following parameters:
+
+<ul>
+    <li>mode</li>
+</ul>
