@@ -31,7 +31,7 @@ The script has following parameters:
 <ul>
     <li>mode: Are we running to insert data or to query data ? Values: <b>insert</b> or <b>report</b></li>
     <li>input: The path to the csv file that contains chappie thread data. Example: <b>sunflow_large_thread.csv</b>. Use this parameter only if you are inserting data into the database.</li>
-    <li>benchmark: A name you give to the benchmark. This parameter should always be supplied. After inserting the data, you should supply the same name you used during insertion<li>
+    <li>benchmark: A name you give to the benchmark. This parameter should always be supplied. After inserting the data, you should supply the same name you used during insertion</li>
     <li>sql_file: The path of to the sql file that contains queries and query names. Use this only if you are using the report mode. For each query, a cs file will be generated and the name will reflect the benchmark and the query name</li>
 
 </ul>
