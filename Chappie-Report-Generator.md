@@ -1,5 +1,5 @@
 <h3>Chappie Report Generator Tool:</h3>
-A python script that generates cvs reports from "chappie.thread.data.csv" by executing direct sql statements. The following functionalities are supported:
+A python script that generates csv reports from "chappie.thread.data.csv" by executing direct sql statements. The following functionalities are supported:
 <br/>
 <br/>
 <ul>
