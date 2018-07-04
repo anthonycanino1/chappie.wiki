@@ -64,9 +64,9 @@ SELECT time,thread_name,SUM(dram),SUM(pkg),SUM(bytes) FROM chappie_thread_data w
 Given than the sql_file contains one query named "q1" and the benchmark name is "test_bench", one csv file will be generated with the name <b>"report_test1_bennch_q1.csv"</b>. The file is <b>"report_${benchmark_name}_${query_name}.csv"</b>
 
 <h3>Final Comments on queries</h3>
-You can write any queries you want. However, there should the following external where clause parameter is a must and it should the only one : <code>where benchmark_name = ?</code>
+You can write any queries you want. However, there the following "where clause parameter" is mandatory and should be the only one : <code>where benchmark_name = ?</code>
 <br/>
-With sql generating reports is much simpler with less time. For example, we can merge intervals in SQL by using inner queries and group-by.
+With sql, generating reports is much simpler with less time. For example, we can merge intervals in SQL by using inner queries and group-by.
 
 <h3>Resetting Database and Removing Everything</h3>
 The script generates a file <b>"chappo.db"</b>. If you want to delete everything inserted and start again, just delete this file.
