@@ -30,5 +30,5 @@ The script has following parameters:
 
 <ul>
     <li>mode: Are we running to insert data or to query data ? Values: <b>insert</b> or <b>report</b></li>
-    <li>input: The path to the csv file that contains chappie thread data. Example: <b>sunflow_large_thread.csv</b></li>
+    <li>input: The path to the csv file that contains chappie thread data. Example: <b>sunflow_large_thread.csv</b>. Use this parameter only if you are inserting data into the database.</li>
 </ul>
