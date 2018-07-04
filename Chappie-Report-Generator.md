@@ -40,5 +40,5 @@ Example:
 <code>python analyze.py -mode insert -input chappie.thread.data.csv -benchmark test1</code>
 
 <h3>Querying and extracting data</h3>
-
+Example: <code>python analyze.py -mode report -sql_file default.sql -benchmark test1</code>
 <h3>Still working on the documentation ... Will notify team once done</h3>
