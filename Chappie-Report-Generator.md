@@ -14,7 +14,9 @@ There is only one table that has the same structure as the "chappie.thread.data.
 <table>
 <tr><td colspan="2" align="center">chappie_thread_data</td></tr>
 <tr><td>Column Name</td><td>Type</td></tr>
-<tr><td></td><td></td></tr>
+<tr><td>benchmark_name</td><td>string</td></tr>
+<tr><td>thread_name</td><td>string</td></tr>
+<tr><td>thread_name</td><td>string</td></tr>
 </table>
 
 
