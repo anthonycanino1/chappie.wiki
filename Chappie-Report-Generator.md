@@ -77,4 +77,5 @@ Splits a csv file into multiple files by a certain column index. For example, if
 
 Example Usage: <code>python split_by_col.py -input input.csv -col 1</code>
 <br/>
+<br/>
 <b>Note:</b>The <b>col</b> parameter is <b>zero</b> indexed. In the previous example, we are splitting based on the second column.
