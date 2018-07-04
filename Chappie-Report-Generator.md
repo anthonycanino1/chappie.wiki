@@ -47,7 +47,7 @@ The structure of the sql is as follows
 <ul>
 <li>line 1 contains the query name</li>
 <li>the following line contains the query</li>
-<li>you can put as many query as you want as long as you follow the above convention. For example, line 3 query name, line 4 contains the query</li>
+<li>you can put as many queries as you want as long as you follow the above convention. For example, line 3 contains query name, line 4 contains the query if we already have the first query set.</li>
 <li>Do not split the query into multiple lines. The parser parses line by line to distinguish the name from the query</li>
 </ul>
 
