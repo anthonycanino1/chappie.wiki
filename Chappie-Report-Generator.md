@@ -70,3 +70,9 @@ With sql, generating reports is much simpler with less time. For example, we can
 
 <h3>Resetting Database and Removing Everything</h3>
 The script generates a file <b>"chappo.db"</b>. If you want to delete everything and start again, just delete this file.
+
+<h3>Other Utilities</h3>
+<h4>split_by_col.py</h4>
+Splits a csv file into multiple file by a certain column index. For example, if we want to draw energy consumption for threads over time in one graph using gnuplot, we need to separate thread logs.
+
+Example Usage: <code>python split_by_col.py -input input.csv -col 1</code>
