@@ -60,4 +60,7 @@ byte_energy_per_thread<br/>
 SELECT time,thread_name,SUM(dram),SUM(pkg),SUM(bytes) FROM chappie_thread_data where benchmark_name = ? GROUP BY benchmark_name,time, thread_name ORDER BY thread_name,TIME ASC
 </div>
 
+<h3>CSV Generated Files</h3>
+Given than the sql_file contains one query named "q1" and the benchmark name is "test_bench", one csv file will be generated with the name <b>"report_test1_bennch_q1.csv"</b>. The file is <b>"report_${benchmark_name}_${query_name}.csv"</b>
+
 <h3>Still working on the documentation ... Will notify team once done</h3>
