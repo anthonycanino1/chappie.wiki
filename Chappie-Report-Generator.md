@@ -29,5 +29,5 @@ The script file name is <b>analyze.py</b> and it requires a file <b>kutils.py</b
 The script has following parameters:
 
 <ul>
-    <li>mode</li>
+    <li>mode: Are we running to insert data or to query data ? Values: <b>insert</b> or <b>report</b>/li>
 </ul>
