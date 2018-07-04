@@ -22,7 +22,7 @@ There is only one table that has the same structure as the "chappie.thread.data.
 <tr><td>bytes</td><td>Integer</td></tr>
 <tr><td>core</td><td>Integer</td></tr>
 </table>
-<div>
+</div>
 
 <h3>Inserting the data into the db :</h3>
 
