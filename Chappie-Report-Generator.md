@@ -67,4 +67,6 @@ Given than the sql_file contains one query named "q1" and the benchmark name is 
 You can write any queries you want. However, there should the following external where clause parameter is a must and it should the only one : <code>where benchmark_name = ?</code>
 <br/>
 With sql generating reports is much simpler with less time. For example, we can merge intervals in SQL by using inner queries and group-by.
-<h3>Almost Done! Sharing Repository</h3>
+
+<h3>Resetting Database and Removing Everything</h3>
+The script generates a file <b>"chappo.db"</b>. If you want to delete everything inserted and start again, just delete this file.
