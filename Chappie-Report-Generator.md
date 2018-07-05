@@ -79,3 +79,9 @@ Example Usage: <code>python split_by_col.py -input input.csv -col 1</code>
 <br/>
 <br/>
 <b>Note:</b>The <b>col</b> parameter is <b>zero</b> indexed. In the previous example, we are splitting based on the second column.
+
+<h4>remove_liers.py</h4>
+A tool that removes outliers from a csv file.<br/>
+It received two parameters: input and col. <br/>
+Exmaple : <code>python remove_liers.py -input chappie.thread.data.csv -col 3</code>
+The output file name for the above example is "chappie.thread.data_no_outliers.csv"
