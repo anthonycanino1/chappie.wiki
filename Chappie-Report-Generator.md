@@ -83,5 +83,5 @@ Example Usage: <code>python split_by_col.py -input input.csv -col 1</code>
 <h4>remove_liers.py</h4>
 A tool that removes outliers from a csv file.<br/>
 It received two parameters: input and col. <br/>
-Exmaple : <code>python remove_liers.py -input chappie.thread.data.csv -col 3</code>
+Exmaple : <code>python remove_liers.py -input chappie.thread.data.csv -col 3</code> <br/>
 The output file name for the above example is "chappie.thread.data_no_outliers.csv"
