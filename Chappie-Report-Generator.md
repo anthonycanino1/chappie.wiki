@@ -35,6 +35,9 @@ The script has following parameters:
     <li>sql_file: The path of to the sql file that contains queries and query names. Use this only if you are using the report mode. For each query, a cs file will be generated and the name will reflect the benchmark and the query name</li>
 </ul>
 
+<h3>Order of columns in chappie.thread.data.csv</h3>
+The order of columns in chappie.thread.data.csv should be : time,thread_name,bytes,dram energy,pkg energ ,core
+
 <h3>Inserting Data</h3>
 Example:
 <code>python analyze.py -mode insert -input chappie.thread.data.csv -benchmark test1</code>
