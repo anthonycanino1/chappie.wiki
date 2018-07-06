@@ -78,7 +78,8 @@ For each iteration of a benchmark, this tool generates a csv file containing the
 <li>Avg of (DRAM + PKG)</li>
 <li>Std of (DRAM + PKG)</li>
 </ul>
-
+<br/>
+<br/>
 Example invocation: <code>python bench_stats.py -benchmark sunflow</code>
 
 <b>Important/Folder Structure</b> Folder structure must be as described in the automation section<
