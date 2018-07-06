@@ -6,7 +6,7 @@ It iterates overall iterations of  each benchmark and generates a graph for the 
 The folder structure should be:
 
 <ul>
-<li>Folder Tool:
+<li>Top-Level Folder Tool:
 <ul>
 <li>
 gnu plot files (plt files)
