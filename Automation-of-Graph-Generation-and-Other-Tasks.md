@@ -67,4 +67,18 @@ It received two parameters: input and col. <br/>
 Exmaple : <code>python remove_liers.py -input chappie.thread.data.csv -col 3</code> <br/>
 The output file name for the above example is "chappie.thread.data_no_outliers.csv"
 
-<h4><ul>bench_stats.py</u></h4>
+<h4><u>bench_stats.py</u></h4>
+For each iteration of a benchmark, this tool generates a csv file containing the following info
+<ul>
+<li>Iteration Name</li>
+<li>Avg of DRAM Energy</li>
+<li>Std of DRAM Energy</li>
+<li>Avg of PKG Energy</li>
+<li>Std of PKG Energy</li>
+<li>Avg of (DRAM + PKG)</li>
+<li>Std of (DRAM + PKG)</li>
+</ul>
+
+Example invocation: <code>python bench_stats.py -benchmark sunflow</code>
+
+<bold>Folder Structure: Folder structure must be as described in the automation section</bold>
