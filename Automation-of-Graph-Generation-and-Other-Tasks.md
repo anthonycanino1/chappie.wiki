@@ -44,6 +44,7 @@ You will need to
 <ul>
 <li>Add code to call the relevant plot file</li>
 <li>Copy the plot new pdf file to the folder</li>
+<li>A new query will be added to the query file</li>
 </ul>
 </li>
 <li>Some code might be written to generate a plot file if needed. If the plot need to have multiple lines per thread</li>
