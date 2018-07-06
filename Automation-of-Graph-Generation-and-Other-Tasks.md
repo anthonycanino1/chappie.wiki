@@ -15,6 +15,19 @@ gnu plot files (plt files)
 Python Scripts Related to Chappie Report Generator: analyze.py, kutils.py, sql files
 </li>
 <li>Remove Outliers Script: remove_liers.py</li>
+<li>Benchmark Stats Script: bench_stats.py</li>
+<li>Automation Scrit: generate_report.sh  Runs across all iterations of a benchmark and generates one report for each iteration</li>
+
+<li>benchmarks</li>
+<ul>
+<li>sunfow</li>
+<ul>
+<li>iteration_1</li>
+<li>iteration_name_does_not_matter</li>
+<li>...etc .. More iterations</li>
+</ul>
+<li>..etc More benchmarks</li>
+</ul>
 </ul>
 
 </li>
