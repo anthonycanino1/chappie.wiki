@@ -66,3 +66,5 @@ A tool that removes outliers from a csv file.<br/>
 It received two parameters: input and col. <br/>
 Exmaple : <code>python remove_liers.py -input chappie.thread.data.csv -col 3</code> <br/>
 The output file name for the above example is "chappie.thread.data_no_outliers.csv"
+
+<h4><ul>bench_stats.py</u></h4>
