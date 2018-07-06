@@ -41,6 +41,7 @@ You will need to
 <ul>
 <li>Create a gnuplot file for that graph</li>
 <li>Modify the generate_report.sh: Code will be similar to the energy/bytes in the shell file
+<ul>
 <li>Add code to call the relevant plot file</li>
 <li>Copy the plot new pdf file to the folder</li>
 </ul>
