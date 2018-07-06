@@ -58,6 +58,8 @@ Example Usage: <code>python split_by_col.py -input input.csv -col 1</code>
 <br/>
 <br/>
 <b>Note:</b>The <b>col</b> parameter is <b>zero</b> indexed. In the previous example, we are splitting based on the second column.
+<br/>
+Example: Separate records in chappie.threads.data.csv into multiple files based on <b>thread name</b>
 
 <h4><u>remove_liers.py</u></h4>
 A tool that removes outliers from a csv file.<br/>
