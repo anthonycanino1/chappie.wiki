@@ -40,6 +40,10 @@ You will need to
 
 <ul>
 <li>Create a gnuplot file for that graph</li>
-<li>Modify the generate_report.sh</li>
+<li>Modify the generate_report.sh: Code will be similar to the energy/bytes in the shell file
+<li>Add code to call the relevant plot file</li>
+<li>Copy the plot new pdf file to the foder</li>
+</ul>
+</li>
 <li>Some code might be written to generate a plot file if needed</li>
 </ul>
