@@ -1,4 +1,4 @@
-<h3>Generate Graph for All Benchmarks</h3>
+<h3>Generate Energy/Bytes for All Benchmarks</h3>
 <h4><u>generate_reports.sh</u></h4>
 
 It iterates overall iterations of  each benchmark and generates a graph for the relation of total bytes and energy and as a pdf.
@@ -32,3 +32,14 @@ Python Scripts Related to Chappie Report Generator: analyze.py, kutils.py, sql f
 </li>
 </u>
  
+<h4><u>Out of generate_reports.sh</u></h4>
+For each benchmark iteration a report will be generated in "reports/${benchmark_name}/${benchmark_folder}
+
+<h3>Adding Other Graphs</h3>
+You will need to
+
+<ul>
+<li>Create a gnuplot file for that graph</li>
+<li>Modify the generate_report.sh</li>
+<li>Some code might be written to generate a plot file if needed</li>
+</ul>
