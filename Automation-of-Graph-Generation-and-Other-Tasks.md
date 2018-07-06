@@ -33,7 +33,7 @@ Python Scripts Related to Chappie Report Generator: analyze.py, kutils.py, sql f
 </u>
  
 <h4><u>Out of generate_reports.sh</u></h4>
-For each benchmark iteration a report will be generated in "reports/${benchmark_name}/${benchmark_folder}
+For each benchmark iteration a report will be generated in "reports/${benchmark_name}/${iteration_name}
 
 <h3>Adding Other Graphs</h3>
 You will need to
