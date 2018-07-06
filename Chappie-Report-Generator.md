@@ -74,17 +74,4 @@ With sql, generating reports is much simpler with less time. For example, we can
 <h3>Resetting Database and Removing Everything</h3>
 The script generates a file <b>"chappo.db"</b>. If you want to delete everything and start again, just delete this file.
 
-<h3>Other Utilities</h3>
-<h4><u>split_by_col.py</u></h4>
-Splits a csv file into multiple files by a certain column index. For example, if we want to draw energy consumption for threads over time in one graph using gnuplot, we need to separate thread logs.
 
-Example Usage: <code>python split_by_col.py -input input.csv -col 1</code>
-<br/>
-<br/>
-<b>Note:</b>The <b>col</b> parameter is <b>zero</b> indexed. In the previous example, we are splitting based on the second column.
-
-<h4><u>remove_liers.py</u></h4>
-A tool that removes outliers from a csv file.<br/>
-It received two parameters: input and col. <br/>
-Exmaple : <code>python remove_liers.py -input chappie.thread.data.csv -col 3</code> <br/>
-The output file name for the above example is "chappie.thread.data_no_outliers.csv"
