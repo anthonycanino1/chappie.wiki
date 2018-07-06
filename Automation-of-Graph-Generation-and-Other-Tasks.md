@@ -1,5 +1,5 @@
 <h3>Generate Graph for All Benchmarks</h3>
-<h4>generate_reports.sh</4>
+<h4>generate_reports.sh</h4>
 
 It iterates overall iterations of  each benchmark and generates a graph for the relation of total bytes and energy and as a pdf.
 
