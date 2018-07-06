@@ -18,18 +18,17 @@ Python Scripts Related to Chappie Report Generator: analyze.py, kutils.py, sql f
 <li>Benchmark Stats Script: bench_stats.py</li>
 <li>Automation Scrit: generate_report.sh  Runs across all iterations of a benchmark and generates one report for each iteration</li>
 
-<li>benchmarks</li>
+<li>benchmarks (folder)</li>
 <ul>
-<li>sunfow</li>
+<li>sunfow (fiolder)</li>
 <ul>
-<li>iteration_1</li>
-<li>iteration_name_does_not_matter</li>
+<li>iteration_1(folder that contains the csv file include chappie.thread.data.csv)</li>
+<li>iteration_name_does_not_matter (Same as above)</li>
 <li>...etc .. More iterations</li>
 </ul>
 <li>..etc More benchmarks</li>
 </ul>
 </ul>
-
 </li>
 </u>
  
