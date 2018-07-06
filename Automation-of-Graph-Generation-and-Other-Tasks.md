@@ -82,4 +82,4 @@ For each iteration of a benchmark, this tool generates a csv file containing the
 <br/>
 Example invocation: <code>python bench_stats.py -benchmark sunflow</code>
 
-<b>Important/Folder Structure</b> Folder structure must be as described in the automation section<
+<b>Important/Folder Structure</b> Folder structure must be as described in the automation section
