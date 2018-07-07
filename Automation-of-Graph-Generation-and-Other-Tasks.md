@@ -1,7 +1,7 @@
 <h3>Generate Energy/Bytes for All Benchmarks</h3>
 <h4><u>generate_reports.sh</u></h4>
 
-It iterates overall iterations of  each benchmark and generates a graph for the relation of total bytes and energy and as a pdf.
+It iterates overall iterations of  each benchmark and generates a graph for the relation between total bytes and energy and produces a pdf file.
 
 The folder structure should be:
 
