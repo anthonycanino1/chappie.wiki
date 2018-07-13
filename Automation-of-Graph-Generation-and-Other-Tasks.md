@@ -20,7 +20,7 @@ Python Scripts Related to Chappie Report Generator: analyze.py, kutils.py, sql f
 
 <li>benchmarks (folder)</li>
 <ul>
-<li>sunfow (fiolder)</li>
+<li>sunfow (folder)</li>
 <ul>
 <li>iteration_1(A folder that contains chappie.thread.data.csv)</li>
 <li>iteration_name_does_not_matter (Same as above)</li>
