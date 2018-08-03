@@ -6,9 +6,9 @@ For Timur:
   3. What sampling rates are we using?
   5. How are we binning threads? Is it call site?
 
-  (TODO) Please make a pass at the chappie algorithm specification.
+  - (TODO) Please make a pass at the chappie algorithm specification.
     - Algorithm #1: Attribution of energy
-  (TODO) Please make a pass at the chappie programmable API code sample 
+  - (TODO) Please make a pass at the chappie programmable API code sample 
 
 For Khaled:
   1. What is the difference between java threads, java system threads, and java daemon threads?
