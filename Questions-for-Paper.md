@@ -17,22 +17,22 @@ For Khaled:
   4. How are we validating ground truth? System-level attribution?
 
 For Rachit:
-  1. Required graphs:
-    A. Physical distribution of energy
-      x-axis: timestamp
-      y-axis: energy
-      stacked bars consisting of cpu #1, cpu #2, dram #1, dram #2
-    B. Application vs system distirubition of energy
-      x-axis: timestamp
-      y-axis: energy
-      stacked bars consisting of energy attributed to application threads, energy attributed to system threads
-    C. Thread distrubition of energy
-      x-axis: timestamp
-      y-axis: energy
-      stacked bars consisting of energy attributed to each application threads at each timestamp
-    D. Total core distrubition of energy
-      x-axis: thread
-      y-axis: energy
-      stacked bars consisting of energy attributed to each application threads for total consumption (the one
-      we worked on together)
+  - Required graphs:
+    - Physical distribution of energy
+      - x-axis: timestamp
+      - y-axis: energy
+      - stacked bars consisting of cpu #1, cpu #2, dram #1, dram #2
+    - Application vs system distirubition of energy
+      - x-axis: timestamp
+      - y-axis: energy
+      - stacked bars consisting of energy attributed to application threads, energy attributed to system threads
+    - Thread distrubition of energy
+      - x-axis: timestamp
+      - y-axis: energy
+      - stacked bars consisting of energy attributed to each application threads at each timestamp
+    - Total core distrubition of energy
+      - x-axis: thread
+      - y-axis: energy
+      - stacked bars consisting of energy attributed to each application threads for total consumption (the one
+        we worked on together)
         
