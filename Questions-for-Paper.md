@@ -11,7 +11,15 @@ For Timur:
   - (TODO) Please make a pass at the chappie programmable API code sample 
 
 For Khaled:
-  1. What is the difference between java threads, java system threads, and java daemon threads?
+  1. What is the difference between java threads, java system threads, and java daemon threads?   
+  
+Any thread created by the application is considered User Thread (Normal Thread). Java System Threads are threads created by the Java Virtual Machine for specific tasks such as Garbage Collection or Signal Handlers.
+
+Daemon threads VS Non-Daemon Threads : There is one important <b>Technical Difference</b>. The java application will not be considered as complete until all <b>Non-Daemon</b> threads are complete. Most of the Java System Threads run as Daemon threads. Another important difference is that they get low priority in terms of scheduling.
+
+You can create a while(true) thread and mark it as a Daemon. Once your application completes, JVM will terminate this daemon thread.
+
+
   2. What have we instrumented with javasist?
   3. What version of javasist, java VM, OLTPBench, dacapo etc are we using?
   4. How are we validating ground truth? System-level attribution?
