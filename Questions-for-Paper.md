@@ -21,8 +21,12 @@ You can create a while(true) thread and mark it as a Daemon. Once your applicati
 
 
   2. What have we instrumented with javasist?
-      System.exit : Adding if(true) return to prevent benchmarks from calling this method
-      ssss
+     <ul>
+      <li>System.exit : Adding if(true) return to prevent benchmarks from calling this method</li>
+      <li>For OS Stats: Instrumenting All Long Methods to insert profiling Callbacks at the beginning and end of each method</li>
+       <li> Profiling Thread Class to record Call Site (Timor Can elaborate more on that) </li>
+       <li> Instrumenting all runnable classes  run method -- (Timor Can elaborate more on that) </li>
+      </ul?
 
 
   3. What version of javasist, java VM, OLTPBench, dacapo etc are we using?
