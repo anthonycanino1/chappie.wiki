@@ -21,6 +21,8 @@ You can create a while(true) thread and mark it as a Daemon. Once your applicati
 
 
   2. What have we instrumented with javasist?
+* System.exit : Adding if(true) return to prevent benchmarks from calling this method
+
   3. What version of javasist, java VM, OLTPBench, dacapo etc are we using?
   4. How are we validating ground truth? System-level attribution?
 
