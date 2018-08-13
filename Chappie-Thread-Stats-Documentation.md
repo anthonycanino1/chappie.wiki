@@ -2,7 +2,7 @@
 
 Below is the format of each line:
 
-${thread_name},${method_name},${event_name},${timestamp},${epcoh},${enrgy_val1},${energy_val1},${energy_val3},${energy_vall4},${thread1_name},${thread1_userjiffies},${thread1_osjiffies},${thread1_core},${thread2_name},${thread2_usersjiffies},${thread2_osjiffies},${thread3_core}
+${thread_name},${method_name},${event_name},${timestamp},${epcoh},${enrgy_val1},${energy_val2},${energy_val3},${energy_vall4},${thread1_name},${thread1_userjiffies},${thread1_osjiffies},${thread1_core},${thread2_name},${thread2_usersjiffies},${thread2_osjiffies},${thread3_core}
 
 Notes:
 <ul>
