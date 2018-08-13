@@ -18,6 +18,7 @@ Below is the contents of each line
 <li>DRAM for second package</li>
 <li>Uncore for second package</li>
 <li>Pacakge for second package</li>
+<li>Number of Jiffies. This indicates the number of OS sample records. An OS sample record includes name of the thread and jiffies readings and core id as described below.</li>
 <li>
 Jiffies Reading:These are also fields of a csv but their length might depend on number of threads
 <ol>
