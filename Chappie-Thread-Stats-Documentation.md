@@ -6,7 +6,10 @@ The code that will invoke run.sh wiht OS stats will look like this:
 sudo /home/kmahmou1/chappie_project/chappie/run/run.sh target/graphchi-java-0.2.2-jar-with-dependencies.jar "" edu.cmu.graphchi.apps.Pagerank "twitter/halftwitter.txt 1 edgelist" -javaagent:/home/kmahmou1/chappie_project/chappie/vendor/method_stats.jar="profile,1,long_method_graphchi,chappie.util.StatsUtil.notify_before,chappie.util.StatsUtil.notify_after" ":/kmahmou1/chappie_project/chappie/vendor/method_stats.jar"
 </p>
 <br/>
-Here, the additional parameters are 👍 
+Here, the additional parameters are:
+<br/>
+<br/>
+
 First Parameters
 -javaagent:/home/kmahmou1/chappie_project/chappie/vendor/method_stats.jar="profile,1,long_method_graphchi,chappie.util.StatsUtil.notify_before,chappie.util.StatsUtil.notify_after"
 <br/>
