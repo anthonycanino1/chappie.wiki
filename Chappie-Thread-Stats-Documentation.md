@@ -55,3 +55,6 @@ Jiffies Reading:These are also fields of a csv but their length might depend on 
 </ol>
 </li>
 </ol>
+
+<h3>Profile Mode</h3>
+profile mode output file name is method_stats.csv and will be created in the current directory.
