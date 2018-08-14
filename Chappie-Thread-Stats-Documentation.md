@@ -18,7 +18,7 @@ Second Parameter:
 ":/kmahmou1/chappie_project/chappie/vendor/method_stats.jar"
 
 
-<b>Important Note:</b> Make sure to the CHAPPIE_PATH variable in your run.sh to point to your chappie installation. 
+<b>Important Note:</b> Make sure to change the CHAPPIE_PATH variable in your run.sh to point to your chappie installation. 
 <br/>
 <br/>
 <b>Important Note:<b/> Make sure you also do "ant jar" when you pull chappie.
