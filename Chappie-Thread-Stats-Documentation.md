@@ -1,11 +1,20 @@
 <h3>Chappie Method-Stats Integration</h3>
 
 The run.sh has been modified to accept additional two parameters. One is a classpath entry that points to the method_stats.jar and the other is related to adding a new java agent.
-<code>
+<p>
 The code that will invoke run.sh wiht OS stats will look like this:
 sudo /home/kmahmou1/chappie_project/chappie/run/run.sh target/graphchi-java-0.2.2-jar-with-dependencies.jar "" edu.cmu.graphchi.apps.Pagerank "twitter/halftwitter.txt 1 edgelist" -javaagent:/home/kmahmou1/chappie_project/chappie/vendor/method_stats.jar="profile,1,long_method_graphchi,chappie.util.StatsUtil.notify_before,chappie.util.StatsUtil.notify_after" ":/kmahmou1/chappie_project/chappie/vendor/method_stats.jar"
-</code>
+</p>
 
+Here, the additional parameters are 👍 
+First Parameters
+-javaagent:/home/kmahmou1/chappie_project/chappie/vendor/method_stats.jar="profile,1,long_method_graphchi,chappie.util.StatsUtil.notify_before,chappie.util.StatsUtil.notify_after"
+Second Parameter:
+":/kmahmou1/chappie_project/chappie/vendor/method_stats.jar"
+
+
+<b>Important Note:</b> Make sure to the CHAPPIE_PATH variable in your run.sh to point to your chappie installation. 
+<b>Important Note:<b/> Make sure you also do "ant jar" when you pull chappie.
 
 
 <h3>Thread Stats CSV File Format</h3>
